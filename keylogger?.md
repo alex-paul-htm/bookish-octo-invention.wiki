@@ -1,0 +1,3 @@
+# No what number are you does not track anything
+***
+Even in the answer box, nothing gets recorded. incase you have any doubts about it you can review the code yourself. ![angry you would even say anything](https://www.google.com/imgres?imgurl=https%3A%2F%2Frobbreport.com%2Fwp-content%2Fuploads%2F2018%2F04%2Fgordon-ramsay-1-e1523056498302.jpg%3Fw%3D1008&imgrefurl=https%3A%2F%2Frobbreport.com%2Ffood-drink%2Fdining%2Fgordon-ramsay-slams-chefs-renouncing-michelin-2859959%2F&tbnid=ktuUlktVwtuOwM&vet=12ahUKEwjBr67sgMP0AhWNZq0KHQzuAQYQMygAegUIARCKAQ..i&docid=HPpLg6FViEd_aM&w=1008&h=567&q=angry%20gordon%20ramsay&safe=active&ved=2ahUKEwjBr67sgMP0AhWNZq0KHQzuAQYQMygAegUIARCKAQ)
