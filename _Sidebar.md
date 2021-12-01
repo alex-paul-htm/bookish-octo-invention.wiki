@@ -1,0 +1,1 @@
+This program is NOT a keylogger nor does it track anything you do!
